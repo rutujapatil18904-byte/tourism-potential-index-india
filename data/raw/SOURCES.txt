@@ -1,0 +1,8 @@
+1. RBI Table13 State-Wise Domestic Tourist Visits - rbi.org.in - downloaded on 11 Dec 2026 - years 2013-2025 
+
+2. RBI Table178 State-Wise Foreign Tourist Visits - rbi.org.in - downloaded on 11 Dec 2026 - years 2011-2025
+
+3. Crimes in India State-Wise - ncrb.mha.gov.in - downloaded on 11 Dec 2026 - years 2015-2024
+
+4. Crimes in India State-Wise against Foreigners - ncrb.mha.gov.in -  downloaded on 11 Dec 2026- years 2015-2024
+
